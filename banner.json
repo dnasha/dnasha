@@ -1,0 +1,25 @@
+{
+  "headline": ["i build what", "i wish existed"],
+  "signature": "@dnasha",
+  "palette": "Amber & Ice",
+  "background": "#000000",
+  "cityLights": "#ffad43",
+  "textAccent": "#a7dbff",
+  "atmosphere": "Blue haze",
+  "atmospherePercent": 85,
+  "shootingStar": {
+    "speedPxPerSecond": 275,
+    "sizePercent": 80,
+    "durationSeconds": 1.5,
+    "trailPx": 115,
+    "intervalSeconds": 5
+  },
+  "initialView": "North America",
+  "rotationSeconds": 60,
+  "twinkle": false,
+  "satellite": false,
+  "sunrise": false,
+  "bloomPercent": 0,
+  "geography": "Natural Earth 1:50m land and lakes",
+  "lights": "Population estimates from GeoNames via geonamescache (cities5000), https://www.geonames.org/ (CC BY 4.0)"
+}
